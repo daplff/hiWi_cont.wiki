@@ -14,7 +14,7 @@ _init Particles_
 * `np` - init number of particles
 * `np_b` - init number of bed particles
 * `npv` - init number of virtual particles  
-
+  
 * `distmin` - minimum distance between open boundary condition particles
 * `dt` - initial timestep
 * `tmax` - end simulation time
