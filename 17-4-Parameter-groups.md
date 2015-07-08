@@ -13,9 +13,10 @@ Some parameters found in the global_2D module of the fortran code (listed by the
 _init Particles_
 * `np` - init number of particles
 * `np_b` - init number of bed particles
-* `npv` - init number of virtual particles  
-_end init Particles_
+* `npv` - init number of virtual particles
 
+
+_end init Particles_
 * `distmin` - minimum distance between open boundary condition particles
 * `dt` - initial timestep
 * `tmax` - end simulation time
